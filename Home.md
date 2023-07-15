@@ -1,3 +1,3 @@
 ## Welcome to the Hello Kitty Online Server Project!
 
-Start by viewing the different pages on the right
+Join us on Discord! https://discord.gg/7Yh52hU2NE
