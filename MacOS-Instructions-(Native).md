@@ -8,7 +8,7 @@
 2) MacOS Sonoma Beta 3 or higher
 3) Apple Silicon Mac
 4) 30GB+ free storage
-5) Rosetta2 installed (softwareupdate --install-rosetta)
+5) Rosetta2 installed (`softwareupdate --install-rosetta`)
 6) x86 VC Redistributables: https://aka.ms/vs/17/release/vc_redist.x86.exe
 7) Flash player 11: https://archive.org/download/flashplayerarchive/get/flashplayer/installers/archive/fp_11.3.300.257_archive.zip/fp_11.3.300.257_archive%2F11_3r300_257%2Fflashplayer11_3r300_257_winax.exe
 8) HKO_Launcher: https://github.com/HelloKittyOnline/HKO-re/releases
