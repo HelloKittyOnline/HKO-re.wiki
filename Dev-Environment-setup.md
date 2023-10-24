@@ -7,7 +7,7 @@ Join the discord server and ask in #general-dev for setup help if you run into i
 
 This makes sure that your client is fully up to date.
 
-4) Download and install MySQL or [MariaDB 10](https://mariadb.org/download/).
+4) Download and install [MariaDB 10](https://mariadb.org/download/).
 5) Download and install [Clean Flash Player](https://gitlab.com/cleanflash/installer/-/releases)
 6) Clone this repo to any directory and open a terminal prompt in said directory
 7) Open a Mariadb console and input the following:
